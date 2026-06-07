@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reservas Seguras | Guatemala</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <body>
+  <div class="container">
+    <h1>Reservaciones Seguras</h1>
+
+
+    <!-- Tab 1: Nueva Reserva -->
+    <div id="tab0" class="tab-content">
+      <form id="reservaForm">
+        <label>Evento:</label>
+        <select id="evento" required></select>
+
+        <label>Nombre completo:</label>
+        <input type="text" id="nombre" placeholder="Juan Pérez López" required>
+
+        <label>DPI:</label>
+        <input type="text" id="dpi" maxlength="13" placeholder="1234567890123" required>
+
+        <label>Teléfono:</label>
+        <input type="tel" id="telefono" maxlength="8" placeholder="55123456" required>
+
+        <label>Domicilio:</label>
+        <input type="text" id="domicilio" placeholder="Zona 10, Ciudad de Guatemala" required>
+
+        <label>Género:</label>
+        <select id="genero" required>
+          <option value="">Seleccione...</option>
+          <option value="Masculino">Masculino</option>
+          <option value="Femenino">Femenino</option>
+          <option value="Otro">Otro</option>
+        </select>
+
+        <button type="submit">Reservar Asiento</button>
+      </form>
+    </div>
+
+    <!-- Tab 2: Agregar Nuevo Evento -->
+    <div id="tab1" class="tab-content" style="display: none;">
+      <form id="eventoForm">
+        
+        <label>Nombre del Evento:</label>
+        <input type="text" id="nombreEvento" required>
+
+        <label>Fecha (YYYY-MM-DD):</label>
+        <input type="date" id="fechaEvento" required>
+
+        <label>Hora:</label>
+        <input type="time" id="horaEvento" required>
+
+        <label>Lugar:</label>
+        <input type="text" id="lugarEvento" required>
+
+        <label>Tipo de Evento:</label>
+        <select id="tipoEvento" required>
+          <option value="">Seleccione...</option>
+          <option value="futbol">Fútbol</option>
+          <option value="basquetbol">Básquetbol</option>
+          <option value="voleibol">Voleibol</option>
+          <option value="concierto">Concierto</option>
+          <option value="teatro">Teatro</option>
+        </select>
+
+        <label>Aforo Máximo:</label>
+        <input type="number" id="aforoEvento" min="1" required>
+
+        <button type="submit">Guardar Evento</button>
+      </form>
+    </div>
+
+    <div id="mensaje"></div>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
